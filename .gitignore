@@ -1,0 +1,27 @@
+# This repo is documentation only. Block vendor/firmware/build artefacts.
+*.bin
+*.BIN
+*.hex
+*.mot
+*.s19
+*.srec
+*.exe
+*.dll
+*.i64
+*.idb
+*.id0
+*.id1
+*.nam
+*.til
+*.gpr
+*.rep/
+*.zip
+*.7z
+*.au
+*.wav
+*.iq
+work/
+vendor/
+decryptor/
+decomp/
+.claude/settings.local.json
